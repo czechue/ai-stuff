@@ -1,0 +1,33 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "jeffh-claude-plugins",
+    "version": "1.0.0",
+    "description": "Various Plugins for Claude Code",
+    "owner": {
+        "name": "Jeff Hui",
+        "email": "jeff@jeffhui.net"
+    },
+    "plugins": [
+        {
+            "name": "humanlayer",
+            "description": "Commands and agents from humanlayer, but without the thought syncing",
+            "source": "./humanlayer",
+            "category": "development",
+            "version": "2025-10-09",
+            "author": {
+                "name": "HumanLayer"
+            }
+        },
+        {
+            "name": "jj",
+            "description": "Jujutsu (jj) version control commands",
+            "source": "./jj",
+            "category": "development",
+            "version": "2025-10-12",
+            "author": {
+                "name": "Jeff Hui",
+                "email": "jeff@jeffhui.net"
+            }
+        }
+    ]
+}
