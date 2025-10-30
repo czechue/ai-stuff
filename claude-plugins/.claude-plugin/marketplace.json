@@ -16,7 +16,15 @@
             "version": "2025-10-09",
             "author": {
                 "name": "HumanLayer"
-            }
+            },
+            "agents": [
+                "./humanlayer/agents/codebase-analyzer.md",
+                "./humanlayer/agents/codebase-locator.md",
+                "./humanlayer/agents/codebase-pattern-finder.md",
+                "./humanlayer/agents/thoughts-analyzer.md",
+                "./humanlayer/agents/thoughts-locator.md",
+                "./humanlayer/agents/web-search-researcher.md"
+            ]
         },
         {
             "name": "jj",

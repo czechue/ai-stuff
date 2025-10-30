@@ -49,8 +49,8 @@ Then wait for the user's input.
 2. **Spawn initial research tasks to gather context**:
    Before asking the user any questions, use specialized agents to research in parallel:
 
-   - Use the **codebase-locator** agent to find all files related to the ticket/task
-   - Use the **codebase-analyzer** agent to understand how the current implementation works
+   - Use the **humanlayer:codebase-locator** agent to find all files related to the ticket/task
+   - Use the **humanlayer:codebase-analyzer** agent to understand how the current implementation works
    - If a Linear ticket is mentioned, use the **linear-ticket-reader** agent to get full details
 
    These agents will:
@@ -104,9 +104,9 @@ After getting initial clarifications:
    - Use the right agent for each type of research:
 
    **For deeper investigation:**
-   - **codebase-locator** - To find more specific files (e.g., "find all files that handle [specific component]")
-   - **codebase-analyzer** - To understand implementation details (e.g., "analyze how [system] works")
-   - **codebase-pattern-finder** - To find similar features we can model after
+   - **humanlayer:codebase-locator** - To find more specific files (e.g., "find all files that handle [specific component]")
+   - **humanlayer:codebase-analyzer** - To understand implementation details (e.g., "analyze how [system] works")
+   - **humanlayer:codebase-pattern-finder** - To find similar features we can model after
 
    **For related tickets:**
    - **linear-searcher** - To find similar issues or past implementations
